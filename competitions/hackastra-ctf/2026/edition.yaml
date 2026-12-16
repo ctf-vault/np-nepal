@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hackastra-ctf-2026
+competition_id: hackastra-ctf
+year: 2026
+name: HackAstra 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-05-29'
+  end: '2026-05-30'
+statistics:
+  participant_count: 86
+  challenge_count: null
+references:
+- title: CTFtime event 3270
+  url: https://ctftime.org/event/3270/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackAstra/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -5,163 +5,163 @@
         {
           "divisions": [],
           "name": "HackAstra 2026",
-          "path": "competitions/hackastra/2026",
+          "path": "competitions/hackastra-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "hackastra-2026-main-crypto-001",
+                  "id": "hackastra-ctf-2026-main-crypto-001",
                   "name": "Alibaba_Cave",
-                  "path": "competitions/hackastra/2026/rounds/main/crypto/001-alibaba-cave",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/crypto/001-alibaba-cave",
                   "slug": "001-alibaba-cave"
                 },
                 {
                   "category": "crypto",
-                  "id": "hackastra-2026-main-crypto-002",
+                  "id": "hackastra-ctf-2026-main-crypto-002",
                   "name": "Cooper_JailBreakout",
-                  "path": "competitions/hackastra/2026/rounds/main/crypto/002-cooper-jailbreakout",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/crypto/002-cooper-jailbreakout",
                   "slug": "002-cooper-jailbreakout"
                 },
                 {
                   "category": "crypto",
-                  "id": "hackastra-2026-main-crypto-003",
+                  "id": "hackastra-ctf-2026-main-crypto-003",
                   "name": "Encriptify",
-                  "path": "competitions/hackastra/2026/rounds/main/crypto/003-encriptify",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/crypto/003-encriptify",
                   "slug": "003-encriptify"
                 },
                 {
                   "category": "crypto",
-                  "id": "hackastra-2026-main-crypto-004",
+                  "id": "hackastra-ctf-2026-main-crypto-004",
                   "name": "NeverLookUP",
-                  "path": "competitions/hackastra/2026/rounds/main/crypto/004-neverlookup",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/crypto/004-neverlookup",
                   "slug": "004-neverlookup"
                 },
                 {
                   "category": "crypto",
-                  "id": "hackastra-2026-main-crypto-005",
+                  "id": "hackastra-ctf-2026-main-crypto-005",
                   "name": "SmartLock",
-                  "path": "competitions/hackastra/2026/rounds/main/crypto/005-smartlock",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/crypto/005-smartlock",
                   "slug": "005-smartlock"
                 },
                 {
                   "category": "forensics",
-                  "id": "hackastra-2026-main-forensics-001",
+                  "id": "hackastra-ctf-2026-main-forensics-001",
                   "name": "Afterglow",
-                  "path": "competitions/hackastra/2026/rounds/main/forensics/001-afterglow",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/forensics/001-afterglow",
                   "slug": "001-afterglow"
                 },
                 {
                   "category": "forensics",
-                  "id": "hackastra-2026-main-forensics-002",
+                  "id": "hackastra-ctf-2026-main-forensics-002",
                   "name": "Ephemeral",
-                  "path": "competitions/hackastra/2026/rounds/main/forensics/002-ephemeral",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/forensics/002-ephemeral",
                   "slug": "002-ephemeral"
                 },
                 {
                   "category": "forensics",
-                  "id": "hackastra-2026-main-forensics-003",
+                  "id": "hackastra-ctf-2026-main-forensics-003",
                   "name": "Ink",
-                  "path": "competitions/hackastra/2026/rounds/main/forensics/003-ink",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/forensics/003-ink",
                   "slug": "003-ink"
                 },
                 {
                   "category": "forensics",
-                  "id": "hackastra-2026-main-forensics-004",
+                  "id": "hackastra-ctf-2026-main-forensics-004",
                   "name": "dump_IT",
-                  "path": "competitions/hackastra/2026/rounds/main/forensics/004-dump-it",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/forensics/004-dump-it",
                   "slug": "004-dump-it"
                 },
                 {
                   "category": "misc",
-                  "id": "hackastra-2026-main-misc-001",
+                  "id": "hackastra-ctf-2026-main-misc-001",
                   "name": "Alignment",
-                  "path": "competitions/hackastra/2026/rounds/main/misc/001-alignment",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/misc/001-alignment",
                   "slug": "001-alignment"
                 },
                 {
                   "category": "misc",
-                  "id": "hackastra-2026-main-misc-002",
+                  "id": "hackastra-ctf-2026-main-misc-002",
                   "name": "CRON_9_Ate_My_Homework",
-                  "path": "competitions/hackastra/2026/rounds/main/misc/002-cron-9-ate-my-homework",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/misc/002-cron-9-ate-my-homework",
                   "slug": "002-cron-9-ate-my-homework"
                 },
                 {
                   "category": "osint",
-                  "id": "hackastra-2026-main-osint-001",
+                  "id": "hackastra-ctf-2026-main-osint-001",
                   "name": "Where",
-                  "path": "competitions/hackastra/2026/rounds/main/osint/001-where",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/osint/001-where",
                   "slug": "001-where"
                 },
                 {
                   "category": "osint",
-                  "id": "hackastra-2026-main-osint-002",
+                  "id": "hackastra-ctf-2026-main-osint-002",
                   "name": "Where_Where",
-                  "path": "competitions/hackastra/2026/rounds/main/osint/002-where-where",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/osint/002-where-where",
                   "slug": "002-where-where"
                 },
                 {
                   "category": "pwn",
-                  "id": "hackastra-2026-main-pwn-001",
+                  "id": "hackastra-ctf-2026-main-pwn-001",
                   "name": "Arcane_Echoes",
-                  "path": "competitions/hackastra/2026/rounds/main/pwn/001-arcane-echoes",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/pwn/001-arcane-echoes",
                   "slug": "001-arcane-echoes"
                 },
                 {
                   "category": "pwn",
-                  "id": "hackastra-2026-main-pwn-002",
+                  "id": "hackastra-ctf-2026-main-pwn-002",
                   "name": "Atlas_Control_Panel",
-                  "path": "competitions/hackastra/2026/rounds/main/pwn/002-atlas-control-panel",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/pwn/002-atlas-control-panel",
                   "slug": "002-atlas-control-panel"
                 },
                 {
                   "category": "pwn",
-                  "id": "hackastra-2026-main-pwn-003",
+                  "id": "hackastra-ctf-2026-main-pwn-003",
                   "name": "Barber_Shop",
-                  "path": "competitions/hackastra/2026/rounds/main/pwn/003-barber-shop",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/pwn/003-barber-shop",
                   "slug": "003-barber-shop"
                 },
                 {
                   "category": "pwn",
-                  "id": "hackastra-2026-main-pwn-004",
+                  "id": "hackastra-ctf-2026-main-pwn-004",
                   "name": "DocServ",
-                  "path": "competitions/hackastra/2026/rounds/main/pwn/004-docserv",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/pwn/004-docserv",
                   "slug": "004-docserv"
                 },
                 {
                   "category": "rev",
-                  "id": "hackastra-2026-main-rev-001",
+                  "id": "hackastra-ctf-2026-main-rev-001",
                   "name": "Barrel_Shift",
-                  "path": "competitions/hackastra/2026/rounds/main/rev/001-barrel-shift",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/rev/001-barrel-shift",
                   "slug": "001-barrel-shift"
                 },
                 {
                   "category": "rev",
-                  "id": "hackastra-2026-main-rev-002",
+                  "id": "hackastra-ctf-2026-main-rev-002",
                   "name": "License_Lapse",
-                  "path": "competitions/hackastra/2026/rounds/main/rev/002-license-lapse",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/rev/002-license-lapse",
                   "slug": "002-license-lapse"
                 },
                 {
                   "category": "rev",
-                  "id": "hackastra-2026-main-rev-003",
+                  "id": "hackastra-ctf-2026-main-rev-003",
                   "name": "VERD",
-                  "path": "competitions/hackastra/2026/rounds/main/rev/003-verd",
+                  "path": "competitions/hackastra-ctf/2026/rounds/main/rev/003-verd",
                   "slug": "003-verd"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/hackastra/2026/rounds/main"
+              "path": "competitions/hackastra-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "hackastra",
+      "id": "hackastra-ctf",
       "name": "HackAstra",
-      "path": "competitions/hackastra"
+      "path": "competitions/hackastra-ctf"
     }
   ],
   "schema_version": "1.0"
